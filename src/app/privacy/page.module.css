@@ -1,0 +1,129 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: calc(100vh - var(--header-height));
+  padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 4rem) 5rem;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.title {
+  font-family: TestSohne, sans-serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: #0d1433;
+}
+
+.subtitle {
+  font-family: TestSohne, sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: #4b5563;
+  text-align: center;
+  max-width: 42rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.content {
+  width: 100%;
+  max-width: 54rem;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(13, 20, 51, 0.12);
+  border-radius: 20px;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  box-shadow: 0 20px 50px rgba(13, 20, 51, 0.06);
+  backdrop-filter: blur(8px);
+  text-align: left;
+}
+
+.lead {
+  font-family: TestSohne, sans-serif;
+  font-size: clamp(1rem, 1.1vw, 1.1rem);
+  line-height: 1.7;
+  color: #1f2937;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(13, 20, 51, 0.08);
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-family: TestSohne, sans-serif;
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  color: #0d1433;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.section p {
+  font-family: TestSohne, sans-serif;
+  font-size: clamp(0.95rem, 1vw, 1.05rem);
+  line-height: 1.7;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+.list {
+  margin: 0.75rem 0 1rem 1.25rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.listItem {
+  font-family: TestSohne, sans-serif;
+  font-size: clamp(0.95rem, 1vw, 1.05rem);
+  line-height: 1.6;
+  color: #374151;
+}
+
+.listItem strong {
+  color: #0d1433;
+}
+
+.link {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.link:hover,
+.link:focus-visible {
+  text-decoration: underline;
+}
+
+.lastUpdated {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(13, 20, 51, 0.08);
+  font-family: TestSohne, sans-serif;
+  font-size: 0.9rem;
+  color: #6b7280;
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 1.5rem 1rem 3.5rem;
+  }
+
+  .content {
+    padding: 1.5rem 1.25rem;
+    border-radius: 16px;
+  }
+
+  .lastUpdated {
+    text-align: left;
+  }
+}

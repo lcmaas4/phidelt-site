@@ -119,3 +119,41 @@
     height: 40px;
   }
 }
+
+.legalBar {
+  width: 100%;
+  max-width: 1400px;
+  margin: 1.5rem auto 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.legalLinks {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.legalLink {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: clamp(11px, 0.8vw, 13px);
+  transition: color 0.2s ease;
+}
+
+.legalLink:hover,
+.legalLink:focus-visible {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.legalDivider {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 10px;
+}

@@ -50,6 +50,18 @@ const Footer: React.FC = () => {
           </Link>
         </nav>
       </div>
+
+      <div className={styles.legalBar}>
+        <div className={styles.legalLinks}>
+          <Link className={styles.legalLink} href="/privacy">
+            Privacy Policy
+          </Link>
+          <span className={styles.legalDivider}>•</span>
+          <Link className={styles.legalLink} href="/messaging-terms">
+            Messaging Terms
+          </Link>
+        </div>
+      </div>
     </footer>
   );
 };
