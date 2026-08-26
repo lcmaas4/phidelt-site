@@ -4,84 +4,116 @@ import Link from 'next/link';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
-  title: 'Messaging Terms | Phi Delta Theta Massachusetts Epsilon',
-  description: 'Messaging Terms & SMS Policy for Phi Delta Theta — Massachusetts Epsilon Chapter',
+  title: 'Text Message Terms and Conditions | Phi Delta Theta Massachusetts Epsilon',
+  description:
+    'Text Message Terms and Conditions for Phi Delta Theta – Massachusetts Epsilon (Northeastern University)',
 };
 
 /**
- * Messaging Terms Page Component
- * Renders terms for the dues reminder text message and email communication program.
+ * Text Message Terms and Conditions Page Component
+ * Mirrors the compliance terms for dues reminders SMS program.
  *
- * @returns JSX element for the Messaging Terms page.
+ * @returns JSX element for the Text Message Terms and Conditions page.
  */
 export default function MessagingTermsPage() {
   return (
     <main className={styles.container}>
-      <h1 className={styles.title}>Messaging Terms</h1>
-      <p className={styles.subtitle}>Phi Delta Theta — Massachusetts Epsilon</p>
+      <h1 className={styles.title}>Text Message Terms and Conditions</h1>
+      <p className={styles.subtitle}>
+        Phi Delta Theta – Massachusetts Epsilon (Northeastern University)
+      </p>
+      <p className={styles.lastUpdated}>Last updated: 25 August 2026</p>
 
       <article className={styles.content}>
-        <div className={styles.lead}>
-          <strong className={styles.leadTitle}>Dues reminder messaging program</strong>
+        <div className={styles.noticeBox}>
           <p>
-            Phi Delta Theta — Massachusetts Epsilon sends dues reminders to chapter members by text
-            message and email.
+            <strong>
+              Consent to receive text messages is not a condition of membership, of any purchase,
+              or of any service from Phi Delta Theta – Massachusetts Epsilon.
+            </strong>
+          </p>
+          <p>
+            Members who do not opt in still receive dues notices by email and are not
+            disadvantaged in any way.
           </p>
         </div>
 
         <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>The programme</h2>
+          <p>
+            Phi Delta Theta – Massachusetts Epsilon sends dues reminders by SMS to initiated
+            members of the chapter who have opted in and who owe dues.
+          </p>
+          <p>
+            Messages tell a member that a dues instalment is upcoming, due today, or overdue.
+            Each message identifies the chapter by name and includes the amount owed, the due
+            date, the remaining balance, and how to pay.
+          </p>
+          <p>
+            <strong>
+              These messages are transactional. They contain no marketing or promotional content of
+              any kind.
+            </strong>
+          </p>
+        </section>
+
+        <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Who receives messages</h2>
           <p>
-            Active members, early alumni, and members on temporary leave who owe chapter dues and have
-            provided a mobile number to the chapter.
+            Only current initiated members of this chapter who have opted in and who owe dues. There
+            is no purchased, rented, or third-party list.
           </p>
         </section>
 
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>How you opt in</h2>
+          <h2 className={styles.sectionTitle}>How to opt in</h2>
           <p>
-            Members provide their mobile number when joining the chapter roster or updating their
-            contact information, and consent to receive dues reminders at that time. Consent is
-            recorded on the chapter contact form.
-          </p>
-        </section>
-
-        <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>What we send</h2>
-          <p>
-            Reminders about dues instalments that are upcoming, due today, or overdue. Messages include
-            the amount owed, the due date, and how to pay. We do not send marketing or promotional
-            messages through this program.
+            By ticking the SMS consent box on the chapter&apos;s member contact form. The box is
+            optional and unchecked by default; you must actively tick it to be enrolled.
           </p>
         </section>
 
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Message frequency</h2>
           <p>
-            Varies with your payment schedule. Typically no more than a few messages per semester, and
-            never more than one message per day.
+            <strong>Message frequency varies</strong> with your payment plan and is{' '}
+            <strong>at most one message per day</strong>.
           </p>
         </section>
 
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Cost</h2>
           <p>
-            We do not charge for these messages. <strong>Message and data rates may apply</strong>{' '}
-            depending on your mobile plan.
+            <strong>Message and data rates may apply.</strong> These are charged by your mobile
+            carrier, not by us. Check your plan if you are unsure.
           </p>
         </section>
 
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Opting out</h2>
+          <h2 className={styles.sectionTitle}>How to stop messages</h2>
           <p>
-            Reply <strong>STOP</strong> to any message to stop receiving texts. You will receive one
-            confirmation message and no further texts. Opting out does not affect email reminders and
-            does not change what you owe.
+            <strong>Reply STOP</strong> to any message. You will receive one confirmation that you
+            have been unsubscribed, and no further messages after that.
           </p>
           <p>
-            Reply <strong>HELP</strong> for help, or contact{' '}
+            You may also email{' '}
             <a className={styles.link} href="mailto:treasurer@nuphidelts.org">
-              treasurer@nuphidelts.org
+              <strong>treasurer@nuphidelts.org</strong>
+            </a>{' '}
+            and ask to be removed.
+          </p>
+          <p>
+            Opting out of text messages does not remove you from the chapter and does not change
+            what you owe. You will continue to receive dues notices by email.
+          </p>
+        </section>
+
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>How to get help</h2>
+          <p>
+            <strong>Reply HELP</strong> to any message, or email{' '}
+            <a className={styles.link} href="mailto:treasurer@nuphidelts.org">
+              <strong>treasurer@nuphidelts.org</strong>
             </a>
             .
           </p>
@@ -89,23 +121,43 @@ export default function MessagingTermsPage() {
 
         <section className={styles.section}>
           <h2 className={styles.sectionTitle}>Carriers</h2>
-          <p>Carriers are not liable for delayed or undelivered messages.</p>
+          <p>Mobile carriers are not liable for delayed or undelivered messages.</p>
         </section>
 
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Privacy</h2>
+          <h2 className={styles.sectionTitle}>Your information</h2>
           <p>
-            See our{' '}
+            <strong>
+              We do not sell, rent, or share mobile numbers or SMS consent with any third party or
+              affiliate for their own marketing or promotional purposes.
+            </strong>{' '}
+            The only parties who process this information are our service providers (Brevo for
+            email, Twilio for SMS, Google for records storage), acting solely on our instructions to
+            deliver these messages.
+          </p>
+          <p>
+            Full details:{' '}
             <Link className={styles.link} href="/privacy">
               Privacy Policy
             </Link>
-            . We do not sell or share mobile numbers or SMS consent with third parties for marketing.
           </p>
         </section>
 
-        <footer className={styles.lastUpdated}>
-          <p>Last updated: August 2026</p>
-        </footer>
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Changes</h2>
+          <p>If these terms change we will update the date at the top of this page.</p>
+        </section>
+
+        <hr className={styles.divider} />
+
+        <div className={styles.signoff}>
+          <p>Phi Delta Theta – Massachusetts Epsilon · Northeastern University · Boston, MA</p>
+          <p>
+            <a className={styles.link} href="mailto:treasurer@nuphidelts.org">
+              <strong>treasurer@nuphidelts.org</strong>
+            </a>
+          </p>
+        </div>
       </article>
     </main>
   );
