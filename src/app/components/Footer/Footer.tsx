@@ -48,6 +48,12 @@ const Footer: React.FC = () => {
           <Link className={styles.navLink} href="/contact">
             Contact Us
           </Link>
+          <Link className={styles.navLink} href="/privacy">
+            Privacy Policy
+          </Link>
+          <Link className={styles.navLink} href="/messaging-terms">
+            Messaging Terms
+          </Link>
         </nav>
       </div>
     </footer>
